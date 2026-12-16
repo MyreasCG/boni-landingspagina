@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boni Selection Health &amp; Beauty — K-beauty ritueel · 보니</title>
+<meta name="description" content="Boni Selection Health & Beauty: Koreaanse huidverzorgingsrituelen met rijstwater, centella en ginseng, aan een eerlijke prijs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Gothic+A1:wght@300;400;500;600&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --rice:#FFF8F1;
+    --milk:#FFFFFF;
+    --blush:#FFC4B4;
+    --peach:#FF9A73;
+    --coral:#F23D2E;
+    --centella:#9EEBB8;
+    --leaf:#14A05A;
+    --haze:#D4C2FF;
+    --ink:#2A2430;
+    --ink-soft:#6B6270;
+    --line:rgba(42,36,48,.12);
+    --radius:28px;
+    --display:"Bodoni Moda", "Didot", Georgia, serif;
+    --body:"Gothic A1", "Segoe UI", sans-serif;
+    --hangul:"Gowun Batang", serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--body);
+    font-weight:400;
+    color:var(--ink);
+    background:var(--rice);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  /* zachte korrel over de hele pagina */
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+  .wrap{width:min(1240px, 100% - 48px);margin-inline:auto}
+  .ko{font-family:var(--hangul)}
+  .eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;font-weight:600;color:var(--ink-soft)}
+  .eyebrow .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--coral);margin:0 .7em 2px;vertical-align:middle}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,248,243,.72);backdrop-filter:blur(16px) saturate(1.4);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  /* Officieel Boni Selection-logo (Colruyt Group), gelinkt vanaf de persruimte — niet gedownload */
+  .logo{display:flex;align-items:center;gap:.7rem}
+  .logo img{height:96px;width:auto;margin:-16px -20px -16px -22px;display:block}
+  .logo .sep{width:1px;height:26px;background:var(--line)}
+  .logo span{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft)}
+  .logo .ko{font-size:.95rem;color:var(--coral);letter-spacing:0;text-transform:none}
+  .nav ul{display:flex;gap:2.4rem;list-style:none;font-size:.86rem;letter-spacing:.04em}
+  .nav ul a{position:relative;padding:.3rem 0}
+  .nav ul a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--ink);transition:right .35s ease}
+  .nav ul a:hover::after{right:0}
+  .cart{display:flex;align-items:center;gap:.55rem;padding:.6rem 1.1rem;border:1px solid var(--ink);border-radius:999px;font-size:.82rem;transition:background .25s,color .25s}
+  .cart:hover{background:var(--ink);color:var(--rice)}
+  .cart .count{display:grid;place-items:center;min-width:22px;height:22px;border-radius:999px;background:var(--coral);color:#fff;font-size:.72rem;font-weight:600;transition:transform .3s cubic-bezier(.3,1.8,.5,1)}
+  .cart .count.bump{transform:scale(1.35)}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;padding:72px 0 120px;overflow:hidden}
+  .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.85;z-index:0}
+  .blob.a{width:620px;height:620px;background:var(--blush);right:-120px;top:-60px;animation:drift 18s ease-in-out infinite alternate}
+  .blob.b{width:420px;height:420px;background:var(--centella);right:300px;bottom:-80px;animation:drift 22s ease-in-out infinite alternate-reverse}
+  .blob.c{width:300px;height:300px;background:var(--haze);left:-120px;top:120px;animation:drift 26s ease-in-out infinite alternate}
+  @keyframes drift{to{transform:translate(40px,-30px) scale(1.08)}}
+
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:620px}
+  .hero h1{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(3rem, 5.8vw, 5.4rem);line-height:.98;letter-spacing:-.02em;margin:1.4rem 0 1.6rem;
+  }
+  .hero h1 em{font-style:italic;color:var(--coral)}
+  .hero h1 .thin{display:block;font-size:.36em;font-style:italic;line-height:1.2;letter-spacing:.01em;color:var(--ink-soft);margin-top:.5rem}
+  .hero p.lead{max-width:30rem;font-size:1.06rem;color:var(--ink-soft);font-weight:300}
+  .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:2.4rem}
+  .btn{display:inline-flex;align-items:center;gap:.7rem;padding:1.05rem 1.7rem;border-radius:999px;font-size:.88rem;letter-spacing:.06em;font-weight:500;transition:transform .25s, box-shadow .25s, background .25s}
+  .btn.primary{background:var(--ink);color:var(--rice);box-shadow:0 18px 30px -18px rgba(42,36,48,.7)}
+  .btn.primary:hover{transform:translateY(-2px);background:var(--coral)}
+  .btn.hot{background:var(--coral);color:#fff;box-shadow:0 18px 30px -14px rgba(242,61,46,.75);position:relative;overflow:hidden}
+  .btn.hot::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shine 3.4s ease-in-out infinite}
+  @keyframes shine{0%,55%{left:-60%}100%{left:130%}}
+  .btn.hot:hover{transform:translateY(-2px);background:#DE2E1F}
+  .btn.ghost{border:1px solid var(--ink)}
+  .usps{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin-top:1.2rem;font-size:.8rem;color:var(--ink-soft)}
+  .usps span::before{content:"✓";color:var(--leaf);font-weight:700;margin-right:.4rem}
+
+  /* ---------- Actiebalk ---------- */
+  .promo-bar{background:var(--ink);color:#fff;font-size:.8rem;padding:.6rem 1rem;display:flex;justify-content:center;align-items:center;gap:.6rem 1.1rem;flex-wrap:wrap;text-align:center}
+  .promo-bar b{color:var(--peach);font-weight:600}
+  .promo-bar .cd{font-variant-numeric:tabular-nums;background:rgba(255,255,255,.12);padding:.2rem .7rem;border-radius:999px;letter-spacing:.04em}
+  .promo-bar a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  .promo-bar a:hover{color:var(--peach)}
+
+  /* ---------- Hero shop-kaartjes ---------- */
+  .glass-note .buy{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-top:.75rem}
+  .glass-note .buy strong{font-family:var(--display);color:var(--ink);font-size:1.1rem;font-weight:500}
+  .mini-add{padding:.5rem .85rem;border-radius:999px;background:var(--ink);color:#fff;font-size:.72rem;font-weight:500;transition:background .2s, transform .2s}
+  .mini-add:hover{background:var(--coral);transform:translateY(-1px)}
+  .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--coral);margin-right:.55rem;vertical-align:middle;animation:pulse 1.8s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,61,46,.6)}70%{box-shadow:0 0 0 10px rgba(242,61,46,0)}100%{box-shadow:0 0 0 0 rgba(242,61,46,0)}}
+
+  /* ---------- Mandje-lade ---------- */
+  .scrim{position:fixed;inset:0;background:rgba(42,36,48,.38);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .3s;z-index:150}
+  .scrim.open{opacity:1;pointer-events:auto}
+  .drawer{position:fixed;top:0;right:0;height:100%;width:min(430px,100%);background:var(--rice);z-index:160;transform:translateX(105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:-30px 0 60px -30px rgba(0,0,0,.45)}
+  .drawer.open{transform:none}
+  .dr-head{display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line)}
+  .dr-head h3{font-family:var(--display);font-weight:500;font-size:1.5rem}
+  .dr-head .x{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);font-size:1.05rem}
+  .dr-head .x:hover{background:var(--ink);color:#fff}
+  .gift{padding:16px 26px 18px;background:linear-gradient(120deg,var(--blush),var(--haze));font-size:.84rem}
+  .gift .bar{height:8px;border-radius:99px;background:rgba(255,255,255,.7);margin-top:.6rem;overflow:hidden}
+  .gift .bar i{display:block;height:100%;width:0;background:var(--coral);border-radius:99px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+  .dr-items{flex:1;overflow:auto;padding:6px 26px;list-style:none}
+  .dr-items li{display:grid;grid-template-columns:54px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);animation:fadeUp .35s both}
+  .sw{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-family:var(--hangul);font-size:.8rem;color:var(--ink);background:radial-gradient(circle at 35% 30%, #fff 0 12%, var(--c1) 40%, var(--c2))}
+  .dr-items b{font-size:.88rem;font-weight:500;display:block;line-height:1.25}
+  .dr-items small{color:var(--ink-soft);font-size:.74rem}
+  .qty{display:flex;align-items:center;gap:.45rem;margin-top:.4rem}
+  .qty button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);font-size:.9rem;line-height:1;background:var(--milk)}
+  .qty button:hover{border-color:var(--ink)}
+  .qty span{min-width:1.2em;text-align:center;font-size:.85rem}
+  .dr-items .lp{font-family:var(--display);font-size:1.05rem}
+  .empty{padding:50px 10px;text-align:center;color:var(--ink-soft)}
+  .empty b{display:block;font-family:var(--display);font-weight:400;font-size:1.4rem;color:var(--ink);margin-bottom:.4rem}
+  .empty .btn{margin-top:1.2rem}
+  .upsell{margin:10px 26px 14px;padding:12px 14px;border-radius:18px;background:var(--milk);display:flex;align-items:center;gap:12px;font-size:.78rem;color:var(--ink-soft)}
+  .upsell .sw{width:44px;height:44px;border-radius:12px}
+  .upsell div{flex:1}
+  .upsell b{display:block;font-size:.85rem;color:var(--ink);font-weight:500}
+  .dr-foot{padding:20px 26px 24px;border-top:1px solid var(--line);background:var(--milk)}
+  .dr-foot .tot{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;font-size:.85rem;color:var(--ink-soft)}
+  .dr-foot .tot strong{font-family:var(--display);font-size:1.8rem;color:var(--ink);font-weight:500}
+  .dr-foot .btn{width:100%;justify-content:center}
+  .dr-foot .cont{display:block;text-align:center;margin-top:12px;font-size:.8rem;text-decoration:underline;text-underline-offset:3px;width:100%}
+
+  /* ---------- Zwevende actiebalk ---------- */
+  .sticky{position:fixed;left:50%;bottom:18px;transform:translate(-50%,170%);z-index:120;display:flex;align-items:center;gap:14px;padding:7px 7px 7px 22px;border-radius:999px;
+    background:rgba(42,36,48,.93);backdrop-filter:blur(12px);color:#fff;box-shadow:0 24px 50px -20px rgba(0,0,0,.55);transition:transform .5s cubic-bezier(.2,1.2,.4,1);font-size:.84rem;white-space:nowrap}
+  .sticky.show{transform:translate(-50%,0)}
+  .sticky b{color:var(--peach);font-weight:600}
+  .sticky .btn{padding:.75rem 1.2rem;font-size:.8rem}
+  .sticky .cartbtn{background:rgba(255,255,255,.14);color:#fff}
+  .sticky .cartbtn:hover{background:rgba(255,255,255,.24)}
+  .btn.ghost:hover{background:var(--milk)}
+  .btn .arr{transition:transform .25s}
+  .btn:hover .arr{transform:translateX(4px)}
+  .hero-meta{display:flex;gap:2.6rem;margin-top:3.2rem;padding-top:1.6rem;border-top:1px solid var(--line);max-width:30rem}
+  .hero-meta strong{display:block;font-family:var(--display);font-size:1.9rem;font-weight:500;line-height:1}
+  .hero-meta span{font-size:.76rem;color:var(--ink-soft);letter-spacing:.04em}
+
+  .vertical-ko{
+    position:absolute;right:-6px;top:50%;transform:translateY(-50%);
+    writing-mode:vertical-rl;font-family:var(--hangul);font-size:1rem;letter-spacing:.6em;color:var(--ink-soft);opacity:.7
+  }
+
+  .stage{position:relative;height:600px;display:flex;align-items:flex-end;justify-content:center}
+  .pedestal{
+    position:absolute;bottom:40px;left:50%;transform:translateX(-50%);
+    width:480px;height:120px;border-radius:50%;
+    background:radial-gradient(ellipse at 50% 35%, #fff 0%, rgba(255,255,255,.85) 40%, rgba(247,221,213,.4) 75%, transparent 76%);
+    box-shadow:0 40px 60px -30px rgba(160,90,80,.35);
+  }
+  .ring{position:absolute;top:10px;right:20px;width:190px;height:190px;animation:spin 28s linear infinite}
+  .ring text{font-family:var(--body);font-size:12px;letter-spacing:.28em;fill:var(--ink);font-weight:500}
+  .ring .ko-t{font-family:var(--hangul)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .ring-core{position:absolute;top:10px;right:20px;width:190px;height:190px;display:grid;place-items:center;pointer-events:none}
+  .ring-core span{width:64px;height:64px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;font-family:var(--hangul);font-size:1.15rem;box-shadow:0 14px 26px -10px rgba(242,61,46,.7)}
+
+  .trio{position:relative;display:flex;align-items:flex-end;gap:54px;padding-bottom:96px;z-index:2}
+  .trio .bt{transform-origin:bottom center}
+  .trio .t1{transform:scale(1.1);animation:float1 7s ease-in-out infinite}
+  .trio .t2{transform:scale(1.3);animation:float2 8s ease-in-out infinite;margin:0 12px}
+  .trio .t3{transform:scale(1.05);animation:float3 6.5s ease-in-out infinite}
+  @keyframes float1{50%{transform:scale(1.1) translateY(-8px)}}
+  @keyframes float2{50%{transform:scale(1.3) translateY(-11px)}}
+  @keyframes float3{50%{transform:scale(1.05) translateY(-6px)}}
+
+  /* ---------- Coverfoto ---------- */
+  .stage .trio{position:absolute;right:-6px;bottom:0;gap:30px;padding-bottom:64px}
+  .stage .pedestal{left:auto;right:-50px;transform:none;width:430px;bottom:18px}
+  .cover-photo{position:absolute;left:0;top:6px;width:400px;height:548px;margin:0;border-radius:220px 220px 36px 36px;overflow:hidden;z-index:1;
+    border:7px solid rgba(255,255,255,.75);box-shadow:0 46px 80px -40px rgba(140,50,40,.6)}
+  .cover-photo img{width:100%;height:100%;object-fit:cover;object-position:45% 28%;display:block}
+  .cover-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, transparent 55%, rgba(255,160,120,.28))}
+  .cover-tag{position:absolute;left:-26px;top:388px;z-index:4;display:flex;flex-direction:column;padding:.85rem 1.15rem;border-radius:18px;
+    background:rgba(255,255,255,.72);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);box-shadow:0 20px 40px -24px rgba(60,30,40,.45);transition:transform .25s}
+  .cover-tag:hover{transform:translateY(-3px)}
+  .cover-tag b{font-family:var(--display);font-weight:500;font-size:1.15rem;line-height:1.1}
+  .cover-tag span:last-child{font-size:.74rem;color:var(--ink-soft);margin-top:.15rem}
+  .cover-tag .pulse{position:absolute;top:12px;right:12px;margin:0}
+  .ring,.ring-core{z-index:3}
+  .stage .glass-note{top:auto;bottom:250px;left:auto;right:150px;z-index:4}
+  .stage .glass-note.n2{bottom:-6px;right:-20px}
+
+  .drop{position:absolute;border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;
+    background:radial-gradient(circle at 32% 28%, #fff 0 14%, rgba(255,255,255,.55) 30%, rgba(255,255,255,.12) 70%);
+    box-shadow:inset -3px -4px 8px rgba(255,255,255,.7), inset 2px 3px 6px rgba(200,140,130,.25), 0 8px 14px -6px rgba(140,80,70,.25);
+    animation:bob 5s ease-in-out infinite}
+  @keyframes bob{50%{transform:translateY(-12px)}}
+
+  .glass-note{
+    position:absolute;left:0;top:40px;z-index:3;
+    padding:1rem 1.2rem;border-radius:20px;max-width:210px;
+    background:rgba(255,255,255,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.8);
+    box-shadow:0 20px 40px -24px rgba(60,30,40,.4);font-size:.78rem;color:var(--ink-soft)
+  }
+  .glass-note b{display:block;color:var(--ink);font-family:var(--display);font-size:1.05rem;font-weight:500;margin-bottom:.2rem}
+  .glass-note.n2{left:auto;right:0;top:auto;bottom:0}
+
+  /* ---------- Bottles (CSS-gerenderd, geen afbeeldingen) ---------- */
+  .bt{--c1:#F4ECE0;--c2:#E7D9C3;--cap:#FFFFFF;--w:86px;--h:170px;--r:20px 20px 24px 24px;--cw:46px;--ch:38px;
+    position:relative;display:inline-block;margin-top:var(--ch)}
+  .bt::after{content:"";position:absolute;left:-18%;width:136%;bottom:-12px;height:22px;z-index:-1;
+    background:radial-gradient(ellipse at center, rgba(70,40,50,.28), transparent 68%)}
+  .bt .body{position:relative;width:var(--w);height:var(--h);border-radius:var(--r);overflow:hidden;
+    background:linear-gradient(95deg, rgba(255,255,255,.92) 0%, var(--c1) 20%, var(--c2) 60%, var(--c1) 85%, rgba(255,255,255,.75) 100%);
+    box-shadow:inset 0 -16px 26px rgba(255,255,255,.45), inset 0 12px 18px rgba(255,255,255,.5), 0 30px 34px -24px rgba(70,40,50,.5)}
+  .bt .body::after{content:"";position:absolute;top:10%;left:12%;width:7px;height:56%;border-radius:6px;
+    background:linear-gradient(rgba(255,255,255,.95), rgba(255,255,255,0))}
+  .bt .cap{position:absolute;left:50%;bottom:100%;transform:translateX(-50%);width:var(--cw);height:var(--ch);border-radius:9px 9px 3px 3px;
+    background:linear-gradient(90deg, rgba(0,0,0,.09), rgba(255,255,255,.55) 28%, rgba(255,255,255,0) 55%, rgba(0,0,0,.12)), var(--cap)}
+  .bt .lbl{position:absolute;left:6px;right:6px;bottom:17%;text-align:center;color:var(--ink);line-height:1.15}
+  .bt .lbl .lg{display:block;width:46px;height:auto;margin:0 auto -6px}
+  .bt .lbl small{display:block;font-size:6.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:4px}
+  .bt .lbl i{display:block;font-family:var(--hangul);font-style:normal;font-size:9px;margin-top:6px;opacity:.85}
+
+  .bt.tall{--w:76px;--h:196px;--cw:40px;--ch:46px}
+  .bt.dropper{--w:80px;--h:122px;--r:28px 28px 20px 20px;--cw:30px;--ch:66px}
+  .bt.dropper .cap{border-radius:15px 15px 3px 3px;
+    background:linear-gradient(90deg, rgba(0,0,0,.1), rgba(255,255,255,.5) 30%, rgba(255,255,255,0) 55%, rgba(0,0,0,.14)),
+               linear-gradient(180deg, var(--cap) 0 56%, #CDB78E 56% 100%)}
+  .bt.jar{--w:134px;--h:82px;--r:18px 18px 28px 28px;--cw:142px;--ch:34px}
+  .bt.jar .cap{border-radius:10px 10px 4px 4px}
+  .bt.jar .lbl{bottom:14%}
+  .bt.tube{--w:84px;--h:178px;--r:4px 4px 26px 26px;--cw:50px;--ch:26px;margin-top:0;margin-bottom:26px}
+  .bt.tube .cap{bottom:auto;top:100%;border-radius:3px 3px 9px 9px}
+  .bt.tube::after{bottom:-38px}
+  .bt.tube .body::before{content:"";position:absolute;top:0;left:0;right:0;height:13px;
+    background:repeating-linear-gradient(90deg, rgba(0,0,0,.08) 0 2px, transparent 2px 5px)}
+  .bt.pouch{--w:120px;--h:160px;--r:12px;margin-top:0}
+  .bt.pouch .cap{display:none}
+  .bt.pouch .body::before{content:"";position:absolute;top:16px;left:0;right:0;border-top:1.5px dashed rgba(42,36,48,.2)}
+  .bt.pouch .lbl{bottom:30%}
+  .bt.pouch .lbl .lg{width:58px}
+  .bt.jar .lbl .lg{width:40px;margin-bottom:-8px}
+
+  /* ---------- Ticker ---------- */
+  .ticker{background:var(--coral);color:#fff;overflow:hidden;padding:20px 0;position:relative;z-index:2}
+  .ticker .track{display:flex;gap:3rem;width:max-content;animation:marquee 40s linear infinite}
+  .ticker span{font-family:var(--display);font-style:italic;font-size:1.4rem;white-space:nowrap;display:flex;align-items:center;gap:3rem}
+  .ticker span .ko{font-style:normal;font-size:1rem;color:#FFE3D6}
+  .ticker span::after{content:"✦";font-style:normal;font-size:.8rem;color:#FFE3D6}
+  @keyframes marquee{to{transform:translateX(-50%)}}
+
+  /* ---------- Section basics ---------- */
+  section{position:relative}
+  .sec{padding:130px 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:64px;flex-wrap:wrap}
+  .sec-head h2{font-family:var(--display);font-weight:400;font-size:clamp(2.4rem, 4.6vw, 4rem);line-height:1.02;letter-spacing:-.015em;margin-top:1rem;max-width:14ch}
+  .sec-head h2 em{color:var(--coral)}
+  .sec-head p{max-width:26rem;color:var(--ink-soft);font-weight:300}
+
+  /* ---------- Ritueel ---------- */
+  .ritual{background:linear-gradient(180deg, var(--rice), #F6EFE7)}
+  .steps{display:grid;grid-template-columns:repeat(7, 1fr);gap:14px;position:relative}
+  .steps::before{content:"";position:absolute;left:3%;right:3%;top:44px;height:1px;background:repeating-linear-gradient(90deg, var(--ink) 0 4px, transparent 4px 10px);opacity:.25}
+  .step{position:relative;padding:22px 18px 26px;border-radius:22px;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.9);
+    transition:transform .35s cubic-bezier(.2,.8,.2,1), background .35s, box-shadow .35s;cursor:pointer;text-align:left}
+  .step:hover,.step.on{transform:translateY(-8px);background:var(--milk);box-shadow:0 26px 40px -28px rgba(60,30,40,.45)}
+  .step .num{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--rice);border:1px solid var(--line);
+    font-family:var(--display);font-size:1.1rem;margin-bottom:18px;transition:background .3s,color .3s}
+  .step.on .num{background:var(--coral);color:#fff;border-color:var(--coral)}
+  .step .ko{font-size:.82rem;color:var(--coral);display:block;margin-bottom:.15rem}
+  .step h3{font-family:var(--display);font-weight:500;font-size:1.12rem;line-height:1.15;margin-bottom:.5rem}
+  .step p{font-size:.78rem;color:var(--ink-soft);line-height:1.5}
+  .ritual-detail{margin-top:34px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:26px 32px;border-radius:var(--radius);background:var(--ink);color:var(--rice)}
+  .ritual-detail .big{font-family:var(--display);font-style:italic;font-size:3.4rem;line-height:1;color:var(--peach)}
+  .ritual-detail h4{font-family:var(--display);font-weight:400;font-size:1.5rem}
+  .ritual-detail p{font-size:.9rem;opacity:.75;font-weight:300}
+  .ritual-detail .tip{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;opacity:.6;max-width:14rem;text-align:right}
+
+  /* ---------- Producten ---------- */
+  .filters{display:flex;gap:8px;flex-wrap:wrap}
+  .filters button{padding:.6rem 1.2rem;border-radius:999px;border:1px solid var(--line);font-size:.82rem;transition:all .25s}
+  .filters button:hover{border-color:var(--ink)}
+  .filters button.on{background:var(--ink);color:var(--rice);border-color:var(--ink)}
+  .grid{display:grid;grid-template-columns:repeat(4, 1fr);gap:22px}
+  .card{position:relative;border-radius:var(--radius);background:var(--milk);overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .4s cubic-bezier(.2,.8,.2,1), box-shadow .4s;animation:fadeUp .6s both}
+  .card:hover{transform:translateY(-6px);box-shadow:0 34px 50px -34px rgba(60,30,40,.5)}
+  .card .visual{height:290px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:40px;position:relative;
+    background:radial-gradient(circle at 50% 70%, rgba(255,255,255,.9) 0 22%, transparent 60%), var(--bg)}
+  .card .visual .bt{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .card:hover .visual .bt{transform:translateY(-8px) rotate(-3deg)}
+  .card .tag{position:absolute;top:16px;left:16px;padding:.3rem .75rem;border-radius:999px;background:rgba(255,255,255,.8);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  .card .tag.hot{background:var(--coral);color:#fff}
+  .card .info{padding:20px 22px 22px;display:flex;flex-direction:column;gap:.35rem;flex:1}
+  .card .info .ko{font-size:.78rem;color:var(--ink-soft)}
+  .card h3{font-family:var(--display);font-weight:500;font-size:1.22rem;line-height:1.15}
+  .card .desc{font-size:.8rem;color:var(--ink-soft);font-weight:300;flex:1}
+  .card .row{display:flex;align-items:center;justify-content:space-between;margin-top:.8rem;padding-top:.9rem;border-top:1px solid var(--line)}
+  .card .price{font-family:var(--display);font-size:1.3rem;font-weight:500}
+  .card .price small{font-family:var(--body);font-size:.72rem;color:var(--ink-soft);margin-left:.4rem;font-weight:400}
+  .add{height:40px;padding:0 1.05rem;border-radius:999px;background:var(--ink);color:#fff;font-size:.8rem;font-weight:500;display:inline-flex;align-items:center;gap:.4rem;transition:transform .25s, background .25s}
+  .add:hover{transform:translateY(-2px);background:var(--coral)}
+  .add.done, .mini-add.done{background:var(--leaf)}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+  /* ---------- Ingrediënten ---------- */
+  .ingredients{background:var(--ink);color:var(--rice);overflow:hidden}
+  .ingredients .sec-head p{color:rgba(251,248,243,.65)}
+  .ingredients .eyebrow{color:rgba(251,248,243,.6)}
+  .ing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .ing{position:relative;padding:34px 30px 36px;border-radius:var(--radius);border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);transition:background .4s}
+  .ing:hover{background:rgba(255,255,255,.07)}
+  .orb{width:150px;height:150px;border-radius:50%;margin-bottom:30px;position:relative;display:grid;place-items:center;
+    background:radial-gradient(circle at 34% 30%, #fff 0 6%, var(--o1) 30%, var(--o2) 78%);
+    box-shadow:inset -14px -18px 30px rgba(0,0,0,.12), 0 30px 60px -20px var(--o2)}
+  .orb .ko{font-size:2.6rem;color:var(--ink);opacity:.8}
+  .ing h3{font-family:var(--display);font-weight:400;font-size:1.9rem;margin-bottom:.2rem}
+  .ing .latin{font-family:var(--display);font-style:italic;font-size:.9rem;opacity:.55;margin-bottom:1rem}
+  .ing p{font-size:.9rem;font-weight:300;opacity:.78}
+  .ing .pct{position:absolute;top:30px;right:30px;font-family:var(--display);font-size:3rem;line-height:1;opacity:.15}
+
+  /* ---------- Gezicht van Boni ---------- */
+  .amb{display:grid;grid-template-columns:.85fr 1.15fr;border-radius:36px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(60,30,40,.5)}
+  .amb-photo{min-height:520px;position:relative;background:radial-gradient(circle at 30% 25%, #fff 0 8%, transparent 40%), linear-gradient(160deg, var(--blush), var(--peach) 60%, var(--haze))}
+  .amb-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
+  .amb-ph{position:absolute;inset:26px;border:2px dashed rgba(42,36,48,.28);border-radius:26px;display:grid;place-content:center;text-align:center;color:var(--ink);font-size:.82rem;padding:24px;gap:.6rem}
+  .amb-ph .ko{font-size:4.4rem;color:#fff;line-height:1;text-shadow:0 10px 30px rgba(242,61,46,.35)}
+  .amb-txt{padding:64px 56px;background:var(--milk);display:flex;flex-direction:column;justify-content:center}
+  .amb-txt h2{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem, 4vw, 3.4rem);line-height:1.04;margin:1rem 0 .3rem}
+  .amb-role{font-size:.85rem;color:var(--ink-soft);margin-bottom:1.4rem}
+  .amb-txt blockquote{font-family:var(--display);font-style:italic;font-size:1.35rem;line-height:1.4;border-left:3px solid var(--coral);padding-left:1.2rem;margin:0 0 1.6rem}
+  .amb-txt .fav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1.8rem}
+  .amb-txt .fav span{padding:.45rem .9rem;border-radius:999px;background:var(--rice);border:1px solid var(--line);font-size:.78rem}
+  .ph{background:#FFF1C2;border-radius:6px;padding:0 .3em}
+  /* Bodoni Moda tekent het koppelteken als haarlijn: in koppen en citaten het streepje uit de broodtekstletter halen */
+  .hy{font-family:var(--body);font-style:normal;font-weight:400;margin:0 .02em}
+  .ph-note{font-size:.74rem;color:var(--ink-soft);margin-top:1.2rem}
+
+  /* ---------- Huidtest ---------- */
+  .quiz-box{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border-radius:36px;overflow:hidden;background:var(--milk);box-shadow:0 40px 80px -50px rgba(60,30,40,.5)}
+  .quiz-left{padding:56px 52px;background:linear-gradient(160deg, var(--blush), var(--haze))}
+  .quiz-left h2{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem, 3.8vw, 3.2rem);line-height:1.04;margin:1rem 0 1.2rem}
+  .quiz-left h2 em{color:var(--coral)}
+  .quiz-left p{color:var(--ink-soft);font-weight:300;max-width:24rem}
+  .types{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:2rem}
+  .types button{text-align:left;padding:1rem 1.1rem;border-radius:18px;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.9);transition:all .25s}
+  .types button b{display:block;font-family:var(--display);font-weight:500;font-size:1.05rem}
+  .types button span{font-size:.74rem;color:var(--ink-soft)}
+  .types button:hover{background:#fff}
+  .types button.on{background:var(--ink);color:var(--rice);border-color:var(--ink)}
+  .types button.on span{color:rgba(251,248,243,.7)}
+  .quiz-right{padding:56px 52px;display:flex;flex-direction:column}
+  .quiz-right .eyebrow{margin-bottom:1rem}
+  .quiz-right h3{font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1.1;margin-bottom:.6rem}
+  .quiz-right .intro{color:var(--ink-soft);font-size:.92rem;font-weight:300;margin-bottom:1.8rem}
+  .routine{list-style:none;display:flex;flex-direction:column;gap:10px;counter-reset:r}
+  .routine li{counter-increment:r;display:grid;grid-template-columns:40px 1fr auto;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:var(--rice);animation:fadeUp .5s both}
+  .routine li::before{content:counter(r, decimal-leading-zero);font-family:var(--display);font-style:italic;font-size:1.3rem;color:var(--coral)}
+  .routine li b{display:block;font-weight:500;font-size:.92rem}
+  .routine li small{font-size:.74rem;color:var(--ink-soft)}
+  .routine li .p{font-family:var(--display);font-size:1rem}
+  .routine-total{margin-top:auto;padding-top:1.6rem;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .routine-total .sum{font-family:var(--display);font-size:1.6rem}
+  .routine-total .sum small{font-family:var(--body);font-size:.78rem;color:var(--ink-soft);display:block}
+
+  /* ---------- Beloftes ---------- */
+  .promises{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .promise{padding:42px 28px;border-right:1px solid var(--line)}
+  .promise:last-child{border-right:0}
+  .promise .ic{width:42px;height:42px;margin-bottom:1.1rem}
+  .promise h4{font-family:var(--display);font-weight:500;font-size:1.2rem;margin-bottom:.35rem}
+  .promise p{font-size:.84rem;color:var(--ink-soft);font-weight:300}
+
+  /* ---------- Nieuwsbrief ---------- */
+  .news{padding:120px 0;text-align:center;position:relative;overflow:hidden}
+  .news .big-ko{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--hangul);font-size:clamp(10rem, 28vw, 24rem);color:var(--blush);opacity:.6;z-index:0;line-height:1;pointer-events:none;user-select:none}
+  .news .inner{position:relative;z-index:1}
+  .news h2{font-family:var(--display);font-weight:400;font-size:clamp(2.4rem, 5vw, 4.2rem);line-height:1.02;margin:1rem auto 1rem;max-width:16ch}
+  .news h2 em{color:var(--coral)}
+  .news p{color:var(--ink-soft);max-width:30rem;margin:0 auto 2.2rem;font-weight:300}
+  .news form{display:flex;max-width:470px;margin:0 auto;padding:6px;border-radius:999px;background:var(--milk);box-shadow:0 24px 40px -28px rgba(60,30,40,.5)}
+  .news input{flex:1;border:0;background:none;padding:0 1.4rem;font:inherit;font-size:.92rem;outline:none;color:var(--ink)}
+  .news .msg{margin-top:1rem;font-size:.85rem;color:var(--leaf);min-height:1.4em}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink);color:rgba(251,248,243,.7);padding:70px 0 34px;font-size:.84rem}
+  .foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:56px}
+  .foot .logo img{filter:brightness(0) invert(1);opacity:.92}
+  .foot .logo .sep{background:rgba(255,255,255,.2)}
+  .foot .logo span{color:rgba(251,248,243,.5)}
+  .foot p{margin-top:1rem;max-width:22rem;font-weight:300}
+  .foot h5{color:var(--rice);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;margin-bottom:1rem}
+  .foot ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+  .foot a:hover{color:var(--peach)}
+  .legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);font-size:.74rem;opacity:.7}
+
+  /* ---------- Toast ---------- */
+  .toast button{color:var(--peach);font-weight:600;text-decoration:underline;text-underline-offset:3px;margin-left:.3rem}
+  .toast.show{pointer-events:auto}
+  .toast{position:fixed;left:50%;bottom:92px;z-index:200;transform:translate(-50%, 220%);opacity:0;pointer-events:none;padding:.9rem 1.4rem;border-radius:999px;background:var(--ink);color:var(--rice);font-size:.85rem;
+    box-shadow:0 20px 40px -20px rgba(0,0,0,.5);transition:transform .45s cubic-bezier(.2,1.4,.4,1), opacity .3s;display:flex;gap:.6rem;align-items:center}
+  .toast.show{transform:translate(-50%, 0);opacity:1}
+  .toast .ko{color:var(--peach)}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease, transform .9s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .hero .stagger > *{opacity:0;animation:fadeUp .9s cubic-bezier(.2,.8,.2,1) forwards}
+  .hero .stagger > *:nth-child(1){animation-delay:.1s}
+  .hero .stagger > *:nth-child(2){animation-delay:.22s}
+  .hero .stagger > *:nth-child(3){animation-delay:.36s}
+  .hero .stagger > *:nth-child(4){animation-delay:.5s}
+  .hero .stagger > *:nth-child(5){animation-delay:.64s}
+  .stage{opacity:0;animation:fadeUp 1.2s .3s cubic-bezier(.2,.8,.2,1) forwards}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1100px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(4,1fr)}
+    .steps::before{display:none}
+    .promises{grid-template-columns:repeat(2,1fr)}
+    .promise:nth-child(2){border-right:0}
+    .promise:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .foot{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .stage{height:480px}
+    .trio{transform:scale(.8);transform-origin:bottom center}
+    .vertical-ko{display:none}
+    .nav ul{display:none}
+    .ing-grid{grid-template-columns:1fr}
+    .quiz-box{grid-template-columns:1fr}
+    .amb{grid-template-columns:1fr}
+    .amb-photo{min-height:360px}
+    .amb-txt{padding:40px 28px}
+    .ritual-detail{grid-template-columns:1fr;text-align:left}
+    .ritual-detail .tip{text-align:left}
+    .stage{height:560px}
+    .cover-photo{width:340px;height:470px}
+    .cover-tag{left:0;top:330px}
+  }
+  @media (max-width:600px){
+    .stage{height:470px}
+    .cover-photo{width:250px;height:350px;border-width:5px}
+    .cover-tag{top:250px;padding:.65rem .9rem}
+    .stage .pedestal{width:300px;right:-60px}
+  }
+  @media (max-width:600px){
+    .grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .promises{grid-template-columns:1fr}
+    .promise{border-right:0;border-bottom:1px solid var(--line)}
+    .glass-note{display:none}
+    .sticky .s-msg{display:none}
+    .sticky{padding-left:7px}
+    .trio{transform:scale(.62)}
+    .ring,.ring-core{width:140px;height:140px;right:0}
+    .quiz-left,.quiz-right{padding:38px 26px}
+    .types{grid-template-columns:1fr}
+    .foot{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="promo-bar" role="region" aria-label="Lanceringsactie">
+  <span>✦ <b>Lanceringsactie:</b> gratis Boni-toilettasje bij 3 K-beauty producten</span>
+  <span class="cd" id="countdown">nog …</span>
+  <a href="#producten">Shop nu →</a>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="Boni Selection Health &amp; Beauty — home">
+      <img src="https://cdn.assets.prezly.com/7425d896-6c75-4aa0-80e3-7fbfdb15e5f1/-/preview/500x500/-/preview/-/format/auto/" alt="Boni Selection">
+      <span class="sep"></span><span>Health &amp; Beauty</span><span class="ko">보니</span>
+    </a>
+    <nav aria-label="Hoofdnavigatie">
+      <ul>
+        <li><a href="#ritueel">Het ritueel</a></li>
+        <li><a href="#producten">Producten</a></li>
+        <li><a href="#ingredienten">Ingrediënten</a></li>
+        <li><a href="#huidtest">Huidtest</a></li>
+      </ul>
+    </nav>
+    <a href="#mandje" class="cart" id="openCart" aria-label="Winkelmandje openen">
+      Mandje <span class="count" id="cartCount">0</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="blob a"></div><div class="blob b"></div><div class="blob c"></div>
+    <div class="wrap hero-grid">
+      <div class="stagger">
+        <div class="eyebrow">Nieuw bij Boni<span class="dot"></span>K-beauty<span class="dot"></span><span class="ko">보니</span></div>
+        <h1>Glow uit Korea,<br>aan een <span style="white-space:nowrap"><em>Boni</em><span class="hy">-</span>prijs.</span><span class="thin">Kwaliteit voor je huid, zacht voor je budget.</span></h1>
+        <p class="lead">Rijstwater, centella en ginseng: de lievelingsingrediënten van Koreaanse huidverzorging, nu als Boni. We besparen op de prijs, nooit op kwaliteit. En net als elk Boni-product: eerst getest door klanten.</p>
+        <div class="ctas">
+          <a href="#producten" class="btn hot">Shop de K-beauty lijn <span class="arr">→</span></a>
+          <a href="#huidtest" class="btn ghost">Vind je routine in 30 sec</a>
+        </div>
+        <div class="usps"><span>Alles onder € 15</span><span>Getest door klanten</span><span>Gratis toilettasje vanaf 3 stuks</span></div>
+        <div class="hero-meta">
+          <div><strong>8</strong><span>K-beauty essentials</span></div>
+          <div><strong>&lt; €15</strong><span>per product</span></div>
+          <div><strong>100%</strong><span>getest door klanten</span></div>
+        </div>
+      </div>
+
+      <div class="stage">
+        <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text textLength="482" lengthAdjust="spacing"><textPath href="#circ" textLength="482" lengthAdjust="spacing">BONI · GLASS SKIN RITUAL · <tspan class="ko-t">맑은 피부</tspan> · </textPath></text>
+        </svg>
+        <div class="ring-core" aria-hidden="true"><span>보니</span></div>
+
+        <!-- Coverfoto: Lisa Colruyt (officiële foto, gelinkt vanaf colruytgroup.com — niet gedownload) -->
+        <figure class="cover-photo">
+          <img src="https://www.colruytgroup.com/content/dam/colruytgroup/cgu/cgu7/lisa-colruyt.jpg/jcr:content/renditions/lisa-colruyt.web.1600.1600.webp" alt="Lisa Colruyt, het gezicht van Boni skincare">
+        </figure>
+        <a href="#gezicht" class="cover-tag"><span class="pulse"></span><b>Lisa Colruyt</b><span>het gezicht van Boni skincare</span></a>
+
+        <div class="glass-note"><b><span class="pulse"></span>Rijstwater toner</b>Verfijnt &amp; geeft die dauwfrisse glow.
+          <div class="buy"><strong>€ 8,99</strong><button class="mini-add" data-add="3">+ In mandje</button></div></div>
+        <div class="glass-note n2"><b><span class="pulse"></span>Centella serum</b>Kalmeert een gevoelige, gestreste huid.
+          <div class="buy"><strong>€ 11,99</strong><button class="mini-add" data-add="5">+ In mandje</button></div></div>
+
+        <span class="drop" style="width:26px;height:30px;left:16%;bottom:250px;animation-delay:-1s"></span>
+        <span class="drop" style="width:14px;height:16px;left:24%;bottom:340px;animation-delay:-2.4s"></span>
+        <span class="drop" style="width:20px;height:24px;right:14%;bottom:330px;animation-delay:-3s"></span>
+        <span class="drop" style="width:11px;height:13px;right:24%;bottom:410px;animation-delay:-.5s"></span>
+
+        <div class="pedestal"></div>
+        <div class="trio" aria-hidden="true">
+          <div class="bt tall t1" style="--c1:#FFF1DE;--c2:#FFD3A1;--cap:#FFFFFF">
+            <div class="cap"></div>
+            <div class="body"><div class="lbl"><img class="lg" src="https://cdn.assets.prezly.com/7425d896-6c75-4aa0-80e3-7fbfdb15e5f1/-/preview/500x500/-/preview/-/format/auto/" alt=""><small>Rice water toner</small><i>쌀뜨물</i></div></div>
+          </div>
+          <div class="bt dropper t2" style="--c1:#C9F5D6;--c2:#6FD891;--cap:#FFFFFF">
+            <div class="cap"></div>
+            <div class="body"><div class="lbl"><img class="lg" src="https://cdn.assets.prezly.com/7425d896-6c75-4aa0-80e3-7fbfdb15e5f1/-/preview/500x500/-/preview/-/format/auto/" alt=""><small>Centella serum</small><i>병풀</i></div></div>
+          </div>
+          <div class="bt jar t3" style="--c1:#FFD6C6;--c2:#FF9C7C;--cap:#FFB36B">
+            <div class="cap"></div>
+            <div class="body"><div class="lbl"><img class="lg" src="https://cdn.assets.prezly.com/7425d896-6c75-4aa0-80e3-7fbfdb15e5f1/-/preview/500x500/-/preview/-/format/auto/" alt=""><small>Ginseng cream</small></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="vertical-ko" aria-hidden="true">맑은 피부 · 보니</div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="track" id="track"></div>
+  </div>
+
+  <!-- RITUEEL -->
+  <section class="sec ritual" id="ritueel">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="eyebrow">Het ritueel<span class="dot"></span><span class="ko">스킨케어 루틴</span></div>
+          <h2>Zeven stappen naar <em>dauwhuid.</em></h2>
+        </div>
+        <p>Koreaanse huidverzorging draait om laagjes: lichte texturen die elkaar versterken. Geen tijd? Begin met stap 1, 3 en 7 — en bouw rustig op.</p>
+      </div>
+      <div class="steps reveal" id="steps"></div>
+      <div class="ritual-detail reveal" id="ritualDetail" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- PRODUCTEN -->
+  <section class="sec" id="producten">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="eyebrow">De collectie<span class="dot"></span><span class="ko">제품</span></div>
+          <h2>Acht <em>essentials</em>, waar voor je geld.</h2>
+        </div>
+        <div class="filters" role="tablist" aria-label="Filter producten">
+          <button class="on" data-f="Alle">Alle</button>
+          <button data-f="Reinigen">Reinigen</button>
+          <button data-f="Verzorgen">Verzorgen</button>
+          <button data-f="Maskers">Maskers</button>
+          <button data-f="Zon">Zon</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- INGREDIËNTEN -->
+  <section class="sec ingredients" id="ingredienten">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="eyebrow">Hero-ingrediënten<span class="dot"></span><span class="ko">성분</span></div>
+          <h2>Uit de Koreaanse <em>keuken</em> van de huid.</h2>
+        </div>
+        <p>Geen ingewikkelde beloftes, wel ingrediënten met een lange traditie in Koreaanse schoonheidsrituelen.</p>
+      </div>
+      <div class="ing-grid">
+        <article class="ing reveal" style="--o1:#FFF2DC;--o2:#FFC680">
+          <span class="pct">01</span>
+          <div class="orb"><span class="ko">쌀</span></div>
+          <h3>Rijstwater</h3>
+          <div class="latin">Oryza sativa</div>
+          <p>Het eeuwenoude geheim van de Koreaanse hofdames. Rijk aan mineralen en zachte zetmelen die de huid egaler en stralender laten ogen.</p>
+        </article>
+        <article class="ing reveal" style="--o1:#D9F8E1;--o2:#3FCB76;transition-delay:.12s">
+          <span class="pct">02</span>
+          <div class="orb"><span class="ko">병풀</span></div>
+          <h3>Centella</h3>
+          <div class="latin">Centella asiatica</div>
+          <p>Ook wel ‘tijgergras’ genoemd. Een rustgevend kruid dat een gevoelige, rode of gestreste huid tot bedaren brengt.</p>
+        </article>
+        <article class="ing reveal" style="--o1:#FFE0D2;--o2:#FF7A52;transition-delay:.24s">
+          <span class="pct">03</span>
+          <div class="orb"><span class="ko">인삼</span></div>
+          <h3>Ginseng</h3>
+          <div class="latin">Panax ginseng</div>
+          <p>De koningswortel van Korea. Geeft een vermoeide huid een energieke boost en ondersteunt de natuurlijke huidbarrière.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEZICHT VAN BONI SKINCARE
+       Invullen in JS-object `ambassador` (onderaan) zodra de persoon schriftelijk akkoord gaf
+       en er een goedgekeurde foto-URL + citaat is. Tot dan toont deze sectie placeholders. -->
+  <section class="sec" id="gezicht" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="amb reveal">
+        <div class="amb-photo" id="ambPhoto"></div>
+        <div class="amb-txt">
+          <div class="eyebrow">Het gezicht van Boni skincare<span class="dot"></span><span class="ko">얼굴</span></div>
+          <h2 id="ambName"></h2>
+          <div class="amb-role" id="ambRole"></div>
+          <blockquote id="ambQuote"></blockquote>
+          <div class="fav"><span>Rijstwater Glow Toner</span><span>Centella Kalmerend Serum</span><span>Daily Sun Milk SPF 50+</span></div>
+          <div><button class="btn hot" id="addGlowSet">Shop de glow-set · <span id="glowSum"></span> <span class="arr">→</span></button></div>
+          <p class="ph-note" id="ambNote"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HUIDTEST -->
+  <section class="sec" id="huidtest">
+    <div class="wrap">
+      <div class="quiz-box reveal">
+        <div class="quiz-left">
+          <div class="eyebrow">Huidtest<span class="dot"></span><span class="ko">피부 타입</span></div>
+          <h2>Welke routine past bij <em>jouw</em> huid?</h2>
+          <p>Kies je huidtype en we stellen meteen een Boni-routine voor. Geen account, geen gedoe.</p>
+          <div class="types" id="types">
+            <button data-t="droog" class="on"><b>Droog</b><span>Trekkerig, schilfertjes</span></button>
+            <button data-t="vet"><b>Vet</b><span>Glans, grote poriën</span></button>
+            <button data-t="gemengd"><b>Gemengd</b><span>Vette T-zone, droge wangen</span></button>
+            <button data-t="gevoelig"><b>Gevoelig</b><span>Snel rood of geïrriteerd</span></button>
+          </div>
+        </div>
+        <div class="quiz-right" aria-live="polite">
+          <div class="eyebrow">Jouw routine</div>
+          <h3 id="rTitle"></h3>
+          <p class="intro" id="rIntro"></p>
+          <ol class="routine" id="routine"></ol>
+          <div class="routine-total">
+            <div class="sum" id="rSum"></div>
+            <button class="btn primary" id="addRoutine">Hele routine in mandje <span class="arr">→</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BELOFTES -->
+  <section class="wrap reveal">
+    <div class="promises">
+      <div class="promise">
+        <svg class="ic" viewBox="0 0 42 42" fill="none" stroke="#F23D2E" stroke-width="1.4"><circle cx="21" cy="21" r="14"/><path d="M14.5 21.5l4.5 4.5 9-10"/></svg>
+        <h4>Getest door klanten</h4>
+        <p>Zoals elk Boni-product eerst uitgeprobeerd door klanten. Pas als het goed zit, ligt het in de winkel.</p>
+      </div>
+      <div class="promise">
+        <svg class="ic" viewBox="0 0 42 42" fill="none" stroke="#F23D2E" stroke-width="1.4"><path d="M9 33C9 18 19 9 34 8c0 15-9 25-24 25z"/><path d="M9 33l14-14"/></svg>
+        <h4>Vegan formules</h4>
+        <p>Zonder ingrediënten van dierlijke oorsprong. Ook onze ‘snail’-essence is plantaardig geïnspireerd.</p>
+      </div>
+      <div class="promise">
+        <svg class="ic" viewBox="0 0 42 42" fill="none" stroke="#F23D2E" stroke-width="1.4"><path d="M12 14h18l-2 22H14z"/><path d="M16 14V9h10v5"/><path d="M17 22a5 5 0 0 0 8 4"/><path d="M25 26l1-3-3 0"/></svg>
+        <h4>Duurzaam gekozen</h4>
+        <p>Toner en essence in navulzakjes: minder plastic, hetzelfde ritueel.</p>
+      </div>
+      <div class="promise">
+        <svg class="ic" viewBox="0 0 42 42" fill="none" stroke="#F23D2E" stroke-width="1.4"><circle cx="21" cy="21" r="14"/><path d="M26 15.5a7 7 0 1 0 0 11"/><path d="M13 19h10M13 23h10"/></svg>
+        <h4>Zacht voor je budget</h4>
+        <p>K-beauty kwaliteit aan een Boni-prijs: elk product onder de € 15.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NIEUWSBRIEF -->
+  <section class="news" id="nieuwsbrief">
+    <div class="big-ko" aria-hidden="true">보니</div>
+    <div class="inner wrap reveal">
+      <div class="eyebrow">Doe mee<span class="dot"></span><span class="ko">테스터</span></div>
+      <h2>Word <em>Boni-tester</em> van onze K-beauty.</h2>
+      <p>Probeer nieuwe producten als eerste, geef je eerlijke mening en beslis mee wat in de rekken komt. Plus elke maand een glow-tip in je mailbox.</p>
+      <form id="newsForm">
+        <label for="email" class="sr" style="position:absolute;left:-9999px">E-mailadres</label>
+        <input type="email" id="email" placeholder="jouw@e-mailadres.be" required>
+        <button class="btn hot" type="submit">Ik doe mee</button>
+      </form>
+      <div class="msg" id="newsMsg"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#" class="logo"><img src="https://cdn.assets.prezly.com/7425d896-6c75-4aa0-80e3-7fbfdb15e5f1/-/preview/500x500/-/preview/-/format/auto/" alt="Boni Selection"><span class="sep"></span><span>Health &amp; Beauty</span></a>
+        <p>Boni is het eigen merk van Colruyt Group. Nu ook met Koreaans geïnspireerde huidverzorging: kwaliteit zonder compromissen, aan een prijs die klopt.</p>
+      </div>
+      <div>
+        <h5>Collectie</h5>
+        <ul><li><a href="#producten">Reinigen</a></li><li><a href="#producten">Verzorgen</a></li><li><a href="#producten">Maskers</a></li><li><a href="#producten">Zonbescherming</a></li></ul>
+      </div>
+      <div>
+        <h5>Ontdek</h5>
+        <ul><li><a href="#ritueel">Het 7-stappenritueel</a></li><li><a href="#ingredienten">Ingrediënten</a></li><li><a href="#huidtest">Huidtest</a></li></ul>
+      </div>
+      <div>
+        <h5>Service</h5>
+        <ul><li><a href="#">Veelgestelde vragen</a></li><li><a href="#">Winkels</a></li><li><a href="#">Contact</a></li></ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Boni Selection · Colruyt Group</span>
+      <span class="ko">맑은 피부, 정직한 가격 — heldere huid, eerlijke prijs</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"><span class="ko">감사합니다</span><span id="toastTxt"></span><button id="toastBtn">Bekijk mandje</button></div>
+
+<!-- Zwevende actiebalk -->
+<div class="sticky" id="sticky">
+  <span class="s-msg" id="stickyMsg"></span>
+  <a href="#huidtest" class="btn hot" id="stickyCta">Start huidtest</a>
+  <button class="btn cartbtn" id="stickyCart">Mandje · <span id="stickyTot">€ 0,00</span></button>
+</div>
+
+<!-- Mandje-lade -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Winkelmandje" aria-hidden="true">
+  <div class="dr-head"><h3>Jouw mandje</h3><button class="x" id="closeCart" aria-label="Sluiten">✕</button></div>
+  <div class="gift" id="gift"></div>
+  <ul class="dr-items" id="drItems"></ul>
+  <div id="upsell"></div>
+  <div class="dr-foot">
+    <div class="tot"><span>Totaal (<span id="drCount">0</span> producten)</span><strong id="drTotal">€ 0,00</strong></div>
+    <button class="btn hot" id="checkout">Naar de kassa <span class="arr">→</span></button>
+    <button class="cont" id="contShop">Verder winkelen</button>
+  </div>
+</aside>
+
+<script>
+  /* ---------- Data ---------- */
+  const products = [
+    {id:1, name:"Rijstmelk Reinigingsolie", ko:"쌀 클렌징 오일", cat:"Reinigen", type:"tall", c1:"#FFF1DC", c2:"#FFD49C", cap:"#FFFFFF", bg:"#FFE6C4", price:7.49, size:"150 ml", label:"Rice cleansing oil", kol:"쌀", desc:"Smelt make-up en SPF weg — stap één van elk avondritueel.", tag:"Bestseller", hot:true},
+    {id:2, name:"Groene Thee Schuimreiniger", ko:"녹차 폼 클렌저", cat:"Reinigen", type:"tube", c1:"#D2F7D9", c2:"#7EDC95", cap:"#14A05A", bg:"#CDF4D7", price:4.99, size:"120 ml", label:"Green tea foam", kol:"녹차", desc:"Een romig schuim dat reinigt zonder trekkerig gevoel."},
+    {id:3, name:"Rijstwater Glow Toner", ko:"쌀뜨물 토너", cat:"Verzorgen", type:"tall", c1:"#FFF3E6", c2:"#FFD2B0", cap:"#FF9A73", bg:"#FFDCCB", price:8.99, size:"200 ml", label:"Rice water toner", kol:"쌀뜨물", desc:"Melkachtige toner die de huid voorbereidt en laat stralen.", tag:"Favoriet"},
+    {id:4, name:"Snail-ish 96 Essence", ko:"달팽이 에센스", cat:"Verzorgen", type:"tall", c1:"#EEE4FF", c2:"#B99BFF", cap:"#FFFFFF", bg:"#E0D2FF", price:12.49, size:"100 ml", label:"Bio-mucin essence", kol:"에센스", desc:"Plantaardig alternatief voor slakkenmucine: soepel en verkwikkend."},
+    {id:5, name:"Centella Kalmerend Serum", ko:"병풀 세럼", cat:"Verzorgen", type:"dropper", c1:"#CBF6D8", c2:"#72D894", cap:"#FFFFFF", bg:"#C4F1D2", price:11.99, size:"30 ml", label:"Centella serum", kol:"병풀", desc:"Een paar druppels rust voor een rode of gestreste huid.", tag:"Nieuw", hot:true},
+    {id:6, name:"Ginseng Barrière Crème", ko:"인삼 크림", cat:"Verzorgen", type:"jar", c1:"#FFD9C8", c2:"#FF9F80", cap:"#FFB36B", bg:"#FFD0BF", price:13.99, size:"50 ml", label:"Ginseng cream", kol:"", desc:"Rijke maar lichte crème die vocht vasthoudt tot de ochtend."},
+    {id:7, name:"Hyaluron Dauw Sheetmasker", ko:"히알루론산 마스크", cat:"Maskers", type:"pouch", c1:"#D3ECFF", c2:"#7FC1FF", cap:"#fff", bg:"#CBE6FF", price:6.99, size:"5 stuks", label:"Dew sheet mask", kol:"마스크", desc:"Twintig minuten pauze, een hele dag dauwfrisse glow."},
+    {id:8, name:"Daily Sun Milk SPF 50+", ko:"선크림", cat:"Zon", type:"tube", c1:"#FFF5C2", c2:"#FFD94F", cap:"#FF7A2E", bg:"#FFEFA6", price:9.99, size:"50 ml", label:"Sun milk SPF50+", kol:"선크림", desc:"Lichtgewicht, geen witte waas — de laatste stap van elke ochtend.", tag:"Must-have"}
+  ];
+
+  const steps = [
+    {ko:"오일 클렌징", t:"Olie­reiniging", d:"Verwijdert make-up & SPF.", p:1, tip:"Op een droge huid masseren, dan emulgeren met water."},
+    {ko:"폼 클렌징", t:"Schuim­reiniging", d:"Reinigt de huid zelf.", p:2, tip:"Dubbel reinigen: vooral 's avonds."},
+    {ko:"토너", t:"Toner", d:"Herstelt & bereidt voor.", p:3, tip:"Indeppen met je handen in plaats van een watje."},
+    {ko:"에센스", t:"Essence", d:"Het hart van de routine.", p:4, tip:"Zachtjes inkloppen voor een betere opname."},
+    {ko:"세럼", t:"Serum", d:"Gerichte verzorging.", p:5, tip:"2–3 druppels volstaan voor het hele gezicht."},
+    {ko:"시트 마스크", t:"Sheet­masker", d:"Extra hydratatie-boost.", p:7, tip:"2 à 3 keer per week, 15–20 minuten."},
+    {ko:"크림 & 선크림", t:"Crème & SPF", d:"Afsluiten en beschermen.", p:8, tip:"Overdag altijd eindigen met SPF."}
+  ];
+
+  const routines = {
+    droog:{title:"Dauw voor een dorstige huid", intro:"Laagjes vocht en een rijke afsluiter — zodat je huid zich de hele dag comfortabel voelt.", ids:[1,3,4,6,8]},
+    vet:{title:"Licht, fris en in balans", intro:"Grondig maar mild reinigen en lichte texturen die niet plakken of glimmen.", ids:[2,3,5,8]},
+    gemengd:{title:"Het beste van twee werelden", intro:"Balans voor de T-zone, extra vocht voor de wangen dankzij een wekelijkse maskerbeurt.", ids:[1,2,3,5,7,8]},
+    gevoelig:{title:"Rust voor een reactieve huid", intro:"Zo weinig stappen als nodig, met kalmerende centella in de hoofdrol.", ids:[1,3,5,6,8]}
+  };
+
+  const euro = n => "€ " + n.toFixed(2).replace(".", ",");
+  const byId = id => products.find(p => p.id === id);
+
+  /* ---------- Fles-markup ---------- */
+  function bottle(p){
+    return `<div class="bt ${p.type}" style="--c1:${p.c1};--c2:${p.c2};--cap:${p.cap}">
+      <div class="cap"></div>
+      <div class="body"><div class="lbl"><img class="lg" src="https://cdn.assets.prezly.com/7425d896-6c75-4aa0-80e3-7fbfdb15e5f1/-/preview/500x500/-/preview/-/format/auto/" alt=""><small>${p.label}</small>${p.kol ? `<i>${p.kol}</i>` : ""}</div></div>
+    </div>`;
+  }
+
+  /* ---------- Ticker ---------- */
+  const ing = [["Rijstwater","쌀"],["Centella","병풀"],["Ginseng","인삼"],["Groene thee","녹차"],["Hyaluronzuur","히알루론산"],["Propolis","프로폴리스"],["Niacinamide","나이아신아마이드"]];
+  const one = ing.map(([n,k]) => `<span>${n} <span class="ko">${k}</span></span>`).join("");
+  document.getElementById("track").innerHTML = one + one;
+
+  /* ---------- Ritueel ---------- */
+  const stepsEl = document.getElementById("steps");
+  const detail = document.getElementById("ritualDetail");
+  stepsEl.innerHTML = steps.map((s,i) => `
+    <button class="step${i===0?" on":""}" data-i="${i}">
+      <span class="num">${String(i+1).padStart(2,"0")}</span>
+      <span class="ko">${s.ko}</span>
+      <h3>${s.t}</h3>
+      <p>${s.d}</p>
+    </button>`).join("");
+  function showStep(i){
+    const s = steps[i], p = byId(s.p);
+    stepsEl.querySelectorAll(".step").forEach((b,j) => b.classList.toggle("on", j===i));
+    detail.innerHTML = `
+      <div class="big">${String(i+1).padStart(2,"0")}</div>
+      <div><h4>${p.name}</h4><p>${s.tip}</p></div>
+      <button class="btn hot" data-add="${p.id}">+ In mandje · ${euro(p.price)}</button>`;
+  }
+  stepsEl.addEventListener("click", e => { const b = e.target.closest(".step"); if (b) showStep(+b.dataset.i); });
+  showStep(0);
+
+  /* ---------- Producten ---------- */
+  const grid = document.getElementById("grid");
+  function renderGrid(filter){
+    const list = filter === "Alle" ? products : products.filter(p => p.cat === filter);
+    grid.innerHTML = list.map((p,i) => `
+      <article class="card" style="--bg:${p.bg};animation-delay:${i*0.06}s">
+        ${p.tag ? `<span class="tag${p.hot?" hot":""}">${p.tag}</span>` : ""}
+        <div class="visual">${bottle(p)}</div>
+        <div class="info">
+          <span class="ko">${p.ko}</span>
+          <h3>${p.name}</h3>
+          <p class="desc">${p.desc}</p>
+          <div class="row">
+            <span class="price">${euro(p.price)}<small>${p.size}</small></span>
+            <button class="add" data-add="${p.id}" aria-label="${p.name} toevoegen aan mandje">+ In mandje</button>
+          </div>
+        </div>
+      </article>`).join("");
+  }
+  document.querySelector(".filters").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    document.querySelectorAll(".filters button").forEach(x => x.classList.toggle("on", x===b));
+    renderGrid(b.dataset.f);
+  });
+  renderGrid("Alle");
+
+  /* ---------- Mandje ---------- */
+  const GIFT_AT = 3;                       // aantal producten voor het gratis toilettasje (actie = placeholder)
+  const cart = new Map();                  // id -> aantal
+  const $ = id => document.getElementById(id);
+  const countEl = $("cartCount");
+  const cartN = () => [...cart.values()].reduce((a,b) => a+b, 0);
+  const cartSum = () => [...cart].reduce((a,[id,q]) => a + byId(id).price*q, 0);
+  let tt;
+  function toastMsg(label){
+    $("toastTxt").textContent = label;
+    $("toast").classList.add("show"); clearTimeout(tt); tt = setTimeout(() => $("toast").classList.remove("show"), 3200);
+  }
+  function giftLine(n){
+    return n >= GIFT_AT
+      ? "✦ <b>Top!</b> Je gratis Boni-toilettasje zit erbij."
+      : `Nog <b>${GIFT_AT-n} product${GIFT_AT-n>1?"en":""}</b> tot je <b>gratis Boni-toilettasje</b>`;
+  }
+  function addToCart(ids, label){
+    ids.forEach(id => cart.set(id, (cart.get(id)||0) + 1));
+    updateCart();
+    countEl.classList.add("bump"); setTimeout(() => countEl.classList.remove("bump"), 300);
+    const n = cartN();
+    toastMsg(label + (n < GIFT_AT ? ` · nog ${GIFT_AT-n} tot je gratis tasje` : ""));
+  }
+  function setQty(id, q){ q > 0 ? cart.set(id, q) : cart.delete(id); updateCart(); }
+  const swatch = p => `<span class="sw" style="--c1:${p.c1};--c2:${p.c2}">${p.kol || p.ko.slice(0,2)}</span>`;
+  function updateCart(){
+    const n = cartN(), sum = cartSum();
+    countEl.textContent = n;
+    $("drCount").textContent = n;
+    $("drTotal").textContent = euro(sum);
+    $("stickyTot").textContent = euro(sum);
+    $("gift").innerHTML = giftLine(n) + `<div class="bar"><i style="width:${Math.min(n/GIFT_AT,1)*100}%"></i></div>`;
+    $("drItems").innerHTML = n === 0
+      ? `<li class="empty" style="display:block;border:0"><b>Je mandje is nog leeg</b>Begin met de huidtest of kies je eerste essential.<br><a href="#huidtest" class="btn hot" data-close>Vind je routine</a></li>`
+      : [...cart].map(([id,q]) => { const p = byId(id); return `
+        <li>${swatch(p)}
+          <div><b>${p.name}</b><small>${p.size}</small>
+            <div class="qty"><button data-q="${id}" data-d="-1" aria-label="Eén minder">−</button><span>${q}</span><button data-q="${id}" data-d="1" aria-label="Eén meer">+</button></div></div>
+          <span class="lp">${euro(p.price*q)}</span></li>`; }).join("");
+    const sug = [3,5,8,1,4].map(byId).find(p => !cart.has(p.id));
+    $("upsell").innerHTML = n > 0 && sug ? `
+      <div class="upsell">${swatch(sug)}<div><b>Maak je routine af</b>${sug.name} · ${euro(sug.price)}</div>
+      <button class="mini-add" data-add="${sug.id}">+ Voeg toe</button></div>` : "";
+    $("stickyMsg").innerHTML = n === 0 ? "Vind jouw K-beauty routine in <b>30 seconden</b>" : giftLine(n);
+    const cta = $("stickyCta");
+    if (n === 0){ cta.textContent = "Start huidtest"; cta.setAttribute("href","#huidtest"); }
+    else { cta.textContent = n < GIFT_AT ? "Shop verder" : "Naar de kassa"; cta.setAttribute("href", n < GIFT_AT ? "#producten" : "#mandje"); }
+  }
+
+  /* Lade open/dicht */
+  function openCart(){ $("drawer").classList.add("open"); $("scrim").classList.add("open"); $("drawer").setAttribute("aria-hidden","false"); }
+  function closeCart(){ $("drawer").classList.remove("open"); $("scrim").classList.remove("open"); $("drawer").setAttribute("aria-hidden","true"); }
+  $("openCart").addEventListener("click", e => { e.preventDefault(); openCart(); });
+  $("stickyCart").addEventListener("click", openCart);
+  $("toastBtn").addEventListener("click", () => { $("toast").classList.remove("show"); openCart(); });
+  $("closeCart").addEventListener("click", closeCart);
+  $("scrim").addEventListener("click", closeCart);
+  $("contShop").addEventListener("click", closeCart);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeCart(); });
+  $("stickyCta").addEventListener("click", e => { if ($("stickyCta").getAttribute("href") === "#mandje"){ e.preventDefault(); openCart(); } });
+  $("checkout").addEventListener("click", () => toastMsg(cartN() ? "Demo: hier start de bestelling" : "Je mandje is nog leeg"));
+
+  /* Eén klik-handler voor alle 'in mandje'-knoppen en aantallen */
+  document.addEventListener("click", e => {
+    const a = e.target.closest("[data-add]");
+    if (a){
+      const p = byId(+a.dataset.add);
+      addToCart([p.id], p.name + " zit in je mandje");
+      if (a.classList.contains("add") || a.classList.contains("mini-add")){
+        const old = a.textContent; a.classList.add("done"); a.textContent = "✓ Toegevoegd";
+        setTimeout(() => { a.classList.remove("done"); a.textContent = old; }, 1300);
+      }
+      return;
+    }
+    const q = e.target.closest("[data-q]");
+    if (q){ const id = +q.dataset.q; setQty(id, (cart.get(id)||0) + +q.dataset.d); return; }
+    if (e.target.closest("[data-close]")) closeCart();
+  });
+  updateCart();
+
+  /* Zwevende balk: verschijnt zodra de hero uit beeld is */
+  new IntersectionObserver(([en]) => $("sticky").classList.toggle("show", !en.isIntersecting), {threshold:0})
+    .observe(document.querySelector(".hero"));
+
+  /* Aftelklok actie: loopt tot zondag 23:59 van deze week (placeholder-actie) */
+  const end = new Date(); end.setDate(end.getDate() + ((7 - end.getDay()) % 7)); end.setHours(23,59,59,0);
+  function tick(){
+    let s = Math.max(0, Math.floor((end - new Date())/1000));
+    const d = Math.floor(s/86400); s %= 86400;
+    const h = Math.floor(s/3600); s %= 3600;
+    const m = Math.floor(s/60); s %= 60;
+    const pad = x => String(x).padStart(2,"0");
+    $("countdown").textContent = `nog ${d}d ${pad(h)}u ${pad(m)}m ${pad(s)}s`;
+  }
+  tick(); setInterval(tick, 1000);
+
+  /* ---------- Gezicht van Boni skincare ----------
+     Vul in NA schriftelijk akkoord van de persoon zelf, met een door haar/hen goedgekeurde foto (URL) en citaat.
+     Zolang een veld leeg is, toont de pagina een duidelijke placeholder. */
+  const ambassador = {
+    name:  "Lisa Colruyt",   // akkoord bevestigd door de opdrachtgever (16/12/2026)
+    role:  "",   // korte omschrijving, zoals goedgekeurd
+    quote: "Goede verzorging hoeft geen luxe te zijn. Met Boni krijg je K-beauty kwaliteit voor elke dag, aan een prijs die klopt.",   // goedgekeurd citaat (bevestigd door opdrachtgever, 16/12/2026)
+    // Officiële foto van de Colruyt Group-website (pagina 'Colruyt Group Foundation', alt "Foto van Lisa Colruyt") — enkel gelinkt, niet gedownload
+    photo: "https://www.colruytgroup.com/content/dam/colruytgroup/cgu/cgu7/lisa-colruyt.jpg/jcr:content/renditions/lisa-colruyt.web.1600.1600.webp"
+  };
+  (function renderAmbassador(){
+    const A = ambassador;
+    $("ambName").innerHTML  = A.name  ? A.name  : `<span class="ph">[Naam ambassadeur]</span>`;
+    $("ambRole").innerHTML  = A.role  ? A.role  : "";
+    $("ambQuote").innerHTML = A.quote ? `“${A.quote.replace(/K-beauty/g, '<span style="white-space:nowrap">K<span class="hy">-</span>beauty</span>')}”` : `<span class="ph">[Goedgekeurd citaat van ${A.name || "de ambassadeur"}]</span>`;
+    $("ambPhoto").innerHTML = A.photo
+      ? `<img src="${A.photo}" alt="${A.name}">`
+      : `<div class="amb-ph"><span class="ko">보니</span><b>Officiële foto${A.name ? " van " + A.name : ""}</b><span>Volgt na goedkeuring</span></div>`;
+    const todo = [!A.photo && "foto", !A.quote && "citaat"].filter(Boolean);   // omschrijving (role) is optioneel
+    $("ambNote").textContent = todo.length ? todo.join(" en ").replace(/^./, c => c.toUpperCase()) + " volg" + (todo.length > 1 ? "en" : "t") + " na goedkeuring door " + (A.name || "de ambassadeur") + "." : "";
+    const set = [3,5,8];
+    $("glowSum").textContent = euro(set.reduce((a,id) => a + byId(id).price, 0));
+    $("addGlowSet").addEventListener("click", () => addToCart(set, "De glow-set zit in je mandje"));
+  })();
+
+  /* ---------- Huidtest ---------- */
+  let current = "droog";
+  function showRoutine(t){
+    current = t;
+    const r = routines[t], items = r.ids.map(byId);
+    document.querySelectorAll("#types button").forEach(b => b.classList.toggle("on", b.dataset.t===t));
+    document.getElementById("rTitle").textContent = r.title;
+    document.getElementById("rIntro").textContent = r.intro;
+    document.getElementById("routine").innerHTML = items.map((p,i) => `
+      <li style="animation-delay:${i*0.07}s"><div><b>${p.name}</b><small>${p.cat} · ${p.size}</small></div><span class="p">${euro(p.price)}</span></li>`).join("");
+    const sum = items.reduce((a,p) => a + p.price, 0);
+    document.getElementById("rSum").innerHTML = `<small>${items.length} producten samen${items.length >= GIFT_AT ? " · + gratis toilettasje" : ""}</small>${euro(sum)}`;
+  }
+  document.getElementById("types").addEventListener("click", e => { const b = e.target.closest("button"); if (b) showRoutine(b.dataset.t); });
+  document.getElementById("addRoutine").addEventListener("click", () => { addToCart(routines[current].ids, "Je volledige routine zit in je mandje"); openCart(); });
+  showRoutine("droog");
+
+  /* ---------- Nieuwsbrief ---------- */
+  document.getElementById("newsForm").addEventListener("submit", e => {
+    e.preventDefault();
+    document.getElementById("newsMsg").textContent = "Welkom bij de Boni-testers! Je hoort snel van ons. 감사합니다 ✦";
+    e.target.reset();
+  });
+
+  /* ---------- Scroll-reveal ---------- */
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+  }), {threshold:.15});
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
